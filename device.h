@@ -18,5 +18,11 @@ void deleteDevice(Device **head,int id);
 void showDevice(Device *head);
 //修改设备状态
 void modifystatus(Device **head,int id);
+//搜索设备
+Device *searchDevice(Device *head,int id);
+//统计设备
+int countDevice(Device *head);
+//释放驱动
+void freeDevice(Device **head);
 
 #endif
